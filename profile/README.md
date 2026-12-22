@@ -10,11 +10,11 @@ The S-MODE GitHub organization has three main goals:
 
 This effort benefits from and contributes to NASA's [Open Science](https://science.nasa.gov/open-science/) initiative.
 
-### :package: Getting the data
+### Getting the data
 
 S-MODE data are archived at NASA's [Physical Oceanography DAAC (PO.DAAC)](https://podaac.jpl.nasa.gov/). The [2022 S-MODE Open Data Workshop](https://github.com/podaac/2022-SMODE-Open-Data-Workshop) has tutorials on finding and loading them.
 
-### :open_file_folder: Repositories
+### :Repositories
 
 | Repository | What it does |
 |---|---|
