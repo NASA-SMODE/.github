@@ -26,13 +26,13 @@ S-MODE data are archived at NASA's [Physical Oceanography DAAC (PO.DAAC)](https:
 
 #### Community repositories
 
-S-MODE code hosted elsewhere. To add yours, see [how to contribute](https://github.com/NASA-SMODE/GuidesAndCheatsheets/blob/main/CONTRIBUTING.md).
+This is where we will provide links to S-MODE code hosted elsewhere. To add yours, see [how to contribute](https://github.com/NASA-SMODE/GuidesAndCheatsheets/blob/main/CONTRIBUTING.md).
 
 | Repository | Author(s) | What it does |
 |---|---|---|
 | *your repository here* | | |
 
-### :handshake: How to contribute
+### How to contribute
 
 We welcome code from S-MODE Science Team members and the wider community, whether it's a whole analysis project, a data-access notebook, or a bug fix.
 
