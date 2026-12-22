@@ -1,4 +1,4 @@
-## Welcome to the NASA S-MODE GitHub organization :octocat:
+## Welcome to the NASA S-MODE GitHub organization
 
 The Sub-Mesoscale Ocean Dynamics Experiment (S-MODE) was a NASA Earth Venture Suborbital-3 mission. S-MODE tested the hypothesis that *submesoscale (1–10 km) ocean dynamics make important contributions to vertical exchange in the upper ocean*. Using aircraft remote sensing, ships, and autonomous platforms, S-MODE ran field campaigns off the coast of California in 2021, 2022 and 2023. You can find more about S-MODE [here](https://espo.nasa.gov/s-mode).
 
